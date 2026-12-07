@@ -32,59 +32,59 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-04 by Central Bank of Bosnia and Herzegovina — 49 rates. Updated 2026-12-04.</summary>
+<summary>Table as text: published 2026-12-05 by Central Bank of Bosnia and Herzegovina — 49 rates. Updated 2026-12-07.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | BAM | buy | 1.192288 |
-| AUD | BAM | middle | 1.195276 |
-| AUD | BAM | sell | 1.198264 |
-| CAD | BAM | buy | 1.263644 |
-| CAD | BAM | middle | 1.266811 |
-| CAD | BAM | sell | 1.269978 |
-| CHF | BAM | buy | 2.123588 |
-| CHF | BAM | middle | 2.12891 |
-| CHF | BAM | sell | 2.134232 |
-| CNY | BAM | buy | 0.270611 |
-| CNY | BAM | middle | 0.271289 |
-| CNY | BAM | sell | 0.271967 |
-| CZK | BAM | buy | 0.080183 |
-| CZK | BAM | middle | 0.080384 |
-| CZK | BAM | sell | 0.080585 |
-| DKK | BAM | buy | 0.261055 |
-| DKK | BAM | middle | 0.261709 |
-| DKK | BAM | sell | 0.262363 |
+| AUD | BAM | buy | 1.186415 |
+| AUD | BAM | middle | 1.189388 |
+| AUD | BAM | sell | 1.192361 |
+| CAD | BAM | buy | 1.265858 |
+| CAD | BAM | middle | 1.269031 |
+| CAD | BAM | sell | 1.272204 |
+| CHF | BAM | buy | 2.115299 |
+| CHF | BAM | middle | 2.120601 |
+| CHF | BAM | sell | 2.125903 |
+| CNY | BAM | buy | 0.270779 |
+| CNY | BAM | middle | 0.271458 |
+| CNY | BAM | sell | 0.272137 |
+| CZK | BAM | buy | 0.079964 |
+| CZK | BAM | middle | 0.080164 |
+| CZK | BAM | sell | 0.080364 |
+| DKK | BAM | buy | 0.261062 |
+| DKK | BAM | middle | 0.261716 |
+| DKK | BAM | sell | 0.26237 |
 | EUR | BAM | buy | 1.95583 |
 | EUR | BAM | middle | 1.95583 |
 | EUR | BAM | sell | 1.95583 |
-| GBP | BAM | buy | 2.339257 |
-| GBP | BAM | middle | 2.34512 |
-| GBP | BAM | sell | 2.350983 |
-| HUF | BAM | buy | 0.00528024 |
-| HUF | BAM | middle | 0.00529347 |
-| HUF | BAM | sell | 0.0053067 |
-| JPY | BAM | buy | 0.01123749 |
-| JPY | BAM | middle | 0.01126565 |
-| JPY | BAM | sell | 0.01129381 |
-| NOK | BAM | buy | 0.182724 |
-| NOK | BAM | middle | 0.183182 |
-| NOK | BAM | sell | 0.18364 |
-| RSD | BAM | buy | 0.01658305 |
-| RSD | BAM | middle | 0.01662461 |
-| RSD | BAM | sell | 0.01666617 |
-| RUB | BAM | buy | 0.02179 |
-| RUB | BAM | middle | 0.021845 |
-| RUB | BAM | sell | 0.0219 |
-| SEK | BAM | buy | 0.173842 |
-| SEK | BAM | middle | 0.174278 |
-| SEK | BAM | sell | 0.174714 |
-| TRY | BAM | buy | 0.035413 |
-| TRY | BAM | middle | 0.035502 |
-| TRY | BAM | sell | 0.035591 |
-| USD | BAM | buy | 1.801922 |
-| USD | BAM | middle | 1.806438 |
-| USD | BAM | sell | 1.810954 |
-| XDR | BAM | middle | 2.410736 |
+| GBP | BAM | buy | 2.338892 |
+| GBP | BAM | middle | 2.344754 |
+| GBP | BAM | sell | 2.350616 |
+| HUF | BAM | buy | 0.0052778 |
+| HUF | BAM | middle | 0.00529103 |
+| HUF | BAM | sell | 0.00530426 |
+| JPY | BAM | buy | 0.01121552 |
+| JPY | BAM | middle | 0.01124363 |
+| JPY | BAM | sell | 0.01127174 |
+| NOK | BAM | buy | 0.181508 |
+| NOK | BAM | middle | 0.181963 |
+| NOK | BAM | sell | 0.182418 |
+| RSD | BAM | buy | 0.01658288 |
+| RSD | BAM | middle | 0.01662444 |
+| RSD | BAM | sell | 0.016666 |
+| RUB | BAM | buy | 0.021692 |
+| RUB | BAM | middle | 0.021746 |
+| RUB | BAM | sell | 0.0218 |
+| SEK | BAM | buy | 0.173633 |
+| SEK | BAM | middle | 0.174068 |
+| SEK | BAM | sell | 0.174503 |
+| TRY | BAM | buy | 0.035419 |
+| TRY | BAM | middle | 0.035508 |
+| TRY | BAM | sell | 0.035597 |
+| USD | BAM | buy | 1.806259 |
+| USD | BAM | middle | 1.810786 |
+| USD | BAM | sell | 1.815313 |
+| XDR | BAM | middle | 2.414981 |
 
 </details>
 
